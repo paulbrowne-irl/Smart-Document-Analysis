@@ -3,23 +3,13 @@
 # ##################################
 #
 # to use: pip install -r requirements.txt
-collections
-csv
-docx
-gensim
-#io
-logging
-nltk
-os
-pandas
-pprint
-PyPDF2
-re
-spacy
-string
-subprocess
-sys
-textract
-win32com.client
-pyLDAvis
-bottle
+python-docx>=1.2.0,<2
+gensim>=4.4.0,<5
+nltk>=3.10.4,<4
+pandas>=2.3.3,<3
+pypdf>=7.2.0,<8
+spacy>=3.8.21,<4
+textract>=2.1.0,<3
+pywin32>=310; sys_platform == "win32"
+pyLDAvis>=3.4.1,<4
+bottle>=0.13.5,<1
